@@ -87,6 +87,8 @@ python scripts/check_data.py
 |---|---|---|
 | `Cost per Frame (USD)` | `IF [fps_1440p_quality] = "OK" THEN [value_price_usd] / [raster_fps_1440p] END` | The main value metric |
 | `Price vs Launch` | `([value_price_usd] - [launch_msrp_usd]) / [launch_msrp_usd]` | Price change since launch |
+| `Cards compared`, `Median price vs launch`, `Lowest cost per frame` | `COUNTD([gpu_id])`, `MEDIAN([Price vs Launch])`, `MIN([Cost per Frame (USD)])` | The three headline figures |
+| `Has Cost?` | `NOT ISNULL([Cost per Frame (USD)])` | Leaves out cards without a usable value |
 | `Card` | `REPLACE(REPLACE([gpu_name], "GeForce ", ""), "Radeon ", "")` | Short chart labels |
 | `Show Row?` | Compares each row with the Vendor, Generation and Memory parameters | One set of controls for all three data sources |
 
