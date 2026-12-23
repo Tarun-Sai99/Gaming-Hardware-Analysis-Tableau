@@ -1,0 +1,114 @@
+table,field,type,description
+GPUs,gpu_id,text,"Unique GPU key. Joins GPUs, GPU Benchmarks, GPU Price History and Price Observations (as product_id)."
+GPUs,gpu_name,text,"GPU model, with memory size where two versions exist."
+GPUs,vendor,text,"NVIDIA, AMD or Intel (chip maker)."
+GPUs,architecture,text,Chip architecture.
+GPUs,product_series,text,Product family.
+GPUs,launch_date,date,Retail launch date in the US.
+GPUs,launch_msrp_usd,number,US launch price in dollars.
+GPUs,shader_units,number,Shader count. Compare only within one vendor's architecture.
+GPUs,boost_clock_mhz,number,"Reference boost clock, MHz."
+GPUs,vram_gb,number,"Graphics memory, GB."
+GPUs,memory_type,text,Graphics memory type.
+GPUs,memory_bus_bits,number,"Memory bus width, bits."
+GPUs,memory_bandwidth_gbps,number,"Memory bandwidth, gigabytes per second."
+GPUs,board_power_w,number,"Reference board power, watts."
+GPUs,spec_source_id,text,"Source of specs and launch details. CPU cores, clocks and power come from TOMS_CPU."
+GPUs,is_current_gen,text,"Yes for RTX 50, RX 9000, Arc B, Ryzen 9000 and Core Ultra 200. Otherwise No."
+GPUs,price_new_usd,number,"GPUs: latest monthly median of the lowest daily new price (Nov or Dec 2026), current-generation cards only. CPUs: lowest December 2026 price found, or the November 2026 price if there was none."
+GPUs,price_new_period,date,"Month the new price covers (first of month), or the exact date for the RX 9070 GRE."
+GPUs,price_used_usd,number,Latest monthly median of the lowest daily used price on eBay.
+GPUs,price_used_period,date,Month the used price covers (first of month).
+GPUs,value_price_usd,number,"Price used in GPU value metrics: new for current generation, used for older cards."
+GPUs,value_price_basis,text,New or Used. Filter on this before comparing value across generations.
+GPUs,price_source_id,text,Source of the price.
+GPUs,raster_fps_1080p,number,"Average fps, 1080p, no ray tracing. Geometric mean of 11 games."
+GPUs,raster_fps_1440p,number,"Average fps, 1440p, no ray tracing."
+GPUs,raster_fps_4k,number,"Average fps, 4K, no ray tracing."
+GPUs,rt_fps_1080p,number,"Average fps, 1080p, ray tracing games."
+GPUs,rt_fps_1440p,number,"Average fps, 1440p, ray tracing games."
+GPUs,rt_fps_4k,number,"Average fps, 4K, ray tracing games."
+GPUs,benchmark_source_id,text,Source of the benchmark results.
+GPUs,usd_per_fps_1440p,number,value_price_usd / raster_fps_1440p. Lower is better.
+GPUs,fps_per_100w_1440p,number,raster_fps_1440p per 100 W of rated board power (not measured power). Higher is better.
+GPUs,value_price_vs_msrp_pct,number,value_price_usd / launch_msrp_usd - 1. A fraction: 0.25 means 25% above launch price.
+GPUs,vram_tier,text,Graphics memory grouped for filters.
+GPUs,notes,text,Known caveats for the row.
+CPUs,cpu_id,text,"Unique CPU key. Joins CPUs, CPU Benchmarks and Price Observations (as product_id)."
+CPUs,cpu_name,text,CPU model.
+CPUs,vendor,text,"NVIDIA, AMD or Intel (chip maker)."
+CPUs,architecture,text,Chip architecture.
+CPUs,product_series,text,Product family.
+CPUs,is_current_gen,text,"Yes for RTX 50, RX 9000, Arc B, Ryzen 9000 and Core Ultra 200. Otherwise No."
+CPUs,launch_date,date,Retail launch date in the US.
+CPUs,launch_msrp_usd,number,US launch price in dollars.
+CPUs,socket,text,Motherboard socket.
+CPUs,cores,number,Total cores.
+CPUs,threads,number,Total threads.
+CPUs,p_cores,number,Performance cores (all cores on AMD).
+CPUs,e_cores,number,Efficiency cores.
+CPUs,base_clock_ghz,number,"Base clock, GHz (performance cores)."
+CPUs,boost_clock_ghz,number,"Maximum boost clock, GHz."
+CPUs,l3_cache_mb,number,"Total L3 cache, MB."
+CPUs,has_3d_vcache,text,Yes for AMD X3D chips.
+CPUs,tdp_w,number,"Base power (TDP), watts."
+CPUs,max_power_w,number,"Maximum turbo or package power, watts."
+CPUs,price_new_usd,number,"GPUs: latest monthly median of the lowest daily new price (Nov or Dec 2026), current-generation cards only. CPUs: lowest December 2026 price found, or the November 2026 price if there was none."
+CPUs,price_date,date,Date of the CPU price.
+CPUs,price_vs_msrp_pct,number,price_new_usd / launch_msrp_usd - 1. A fraction: 0.25 means 25% above launch price.
+CPUs,gaming_score_pct,number,1080p gaming speed. Ryzen 7 9850X3D = 100.
+CPUs,single_thread_score_pct,number,Single-threaded app speed. Core Ultra 7 270K Plus = 100.
+CPUs,multi_thread_score_pct,number,Multi-threaded app speed. Ryzen 9 9950X3D2 = 100.
+CPUs,usd_per_gaming_point,number,price_new_usd / gaming_score_pct. Lower is better.
+CPUs,usd_per_multi_thread_point,number,price_new_usd / multi_thread_score_pct. Lower is better.
+CPUs,spec_source_id,text,"Source of specs and launch details. CPU cores, clocks and power come from TOMS_CPU."
+CPUs,price_source_id,text,Source of the price.
+CPUs,benchmark_source_id,text,Source of the benchmark results.
+CPUs,notes,text,Known caveats for the row.
+GPU Benchmarks,gpu_id,text,"Unique GPU key. Joins GPUs, GPU Benchmarks, GPU Price History and Price Observations (as product_id)."
+GPU Benchmarks,gpu_name,text,"GPU model, with memory size where two versions exist."
+GPU Benchmarks,vendor,text,"NVIDIA, AMD or Intel (chip maker)."
+GPU Benchmarks,product_series,text,Product family.
+GPU Benchmarks,is_current_gen,text,"Yes for RTX 50, RX 9000, Arc B, Ryzen 9000 and Core Ultra 200. Otherwise No."
+GPU Benchmarks,test_type,text,Type of benchmark.
+GPU Benchmarks,resolution,text,"1080p, 1440p or 4K."
+GPU Benchmarks,avg_fps,number,Average frames per second.
+GPU Benchmarks,relative_score_pct,number,Score as a percentage of the fastest product in the same test.
+GPU Benchmarks,quality_flag,text,"OK, or Check for a value that looks out of line. Values are kept as published."
+GPU Benchmarks,quality_note,text,Why a benchmark is marked Check.
+GPU Benchmarks,source_id,text,Key to the Sources table.
+CPU Benchmarks,cpu_id,text,"Unique CPU key. Joins CPUs, CPU Benchmarks and Price Observations (as product_id)."
+CPU Benchmarks,cpu_name,text,CPU model.
+CPU Benchmarks,vendor,text,"NVIDIA, AMD or Intel (chip maker)."
+CPU Benchmarks,product_series,text,Product family.
+CPU Benchmarks,is_current_gen,text,"Yes for RTX 50, RX 9000, Arc B, Ryzen 9000 and Core Ultra 200. Otherwise No."
+CPU Benchmarks,test_type,text,Type of benchmark.
+CPU Benchmarks,relative_score_pct,number,Score as a percentage of the fastest product in the same test.
+CPU Benchmarks,baseline_cpu,text,CPU that equals 100 in this test.
+CPU Benchmarks,source_id,text,Key to the Sources table.
+GPU Price History,gpu_id,text,"Unique GPU key. Joins GPUs, GPU Benchmarks, GPU Price History and Price Observations (as product_id)."
+GPU Price History,gpu_name,text,"GPU model, with memory size where two versions exist."
+GPU Price History,vendor,text,"NVIDIA, AMD or Intel (chip maker)."
+GPU Price History,product_series,text,Product family.
+GPU Price History,is_current_gen,text,"Yes for RTX 50, RX 9000, Arc B, Ryzen 9000 and Core Ultra 200. Otherwise No."
+GPU Price History,month,date,First day of the month the price covers.
+GPU Price History,condition,text,New or Used.
+GPU Price History,median_low_price_usd,number,"Median of the lowest daily price in that month, dollars."
+GPU Price History,quality_flag,text,"OK, or Check for a value that looks out of line. Values are kept as published."
+GPU Price History,pct_of_launch_msrp,number,median_low_price_usd / launch_msrp_usd. A fraction: 1.25 means 125% of launch price.
+GPU Price History,source_id,text,Key to the Sources table.
+Price Observations,component,text,GPU or CPU.
+Price Observations,product_id,text,Matches gpu_id or cpu_id.
+Price Observations,product_name,text,Product model.
+Price Observations,condition,text,New or Used.
+Price Observations,price_usd,number,"Listing price in dollars, before tax."
+Price Observations,observed_date,date,Date of the price.
+Price Observations,retailer,text,"Store, or ""Lowest found"" when the source does not name one."
+Price Observations,source_id,text,Key to the Sources table.
+Price Observations,notes,text,Known caveats for the row.
+Sources,source_id,text,Key to the Sources table.
+Sources,source_name,text,Name of the source.
+Sources,url,text,Link to the source.
+Sources,source_updated,date,"Date the source says it was updated, where known."
+Sources,used_for,text,What the source supplies.
+Sources,accessed,date,Date the source was read.

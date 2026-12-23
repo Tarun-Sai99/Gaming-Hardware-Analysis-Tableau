@@ -1,0 +1,69 @@
+component,product_id,product_name,condition,price_usd,observed_date,retailer,source_id,notes
+CPU,CPU032,Ryzen 7 9700X,New,249.99,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU033,Ryzen 7 7700X3D,New,314.0,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU005,Ryzen 7 7800X3D,New,329.0,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU002,Ryzen 7 9800X3D,New,399.0,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU004,Ryzen 9 9900X3D,New,479.99,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU011,Ryzen 9 9950X,New,499.0,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU006,Ryzen 9 7950X3D,New,668.95,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU010,Ryzen 9 7900X3D,New,689.99,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU025,Ryzen 5 7600X,New,150.31,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU009,Core Ultra 7 270K Plus,New,289.0,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU023,Core Ultra 7 265K,New,347.46,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU036,Ryzen 7 5700X,New,169.99,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU034,Ryzen 7 5800X3D,New,328.98,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU008,Core i9-14900K,New,389.99,2026-12-23,Amazon,DCD,"Lowest new listing, may be a marketplace seller"
+CPU,CPU001,Ryzen 7 9850X3D,New,454.0,2026-12-21,Newegg,TFH_CPU,Sold by Newegg
+CPU,CPU002,Ryzen 7 9800X3D,New,444.0,2026-12-21,Newegg,TFH_CPU,Sold by Newegg
+CPU,CPU003,Ryzen 9 9950X3D,New,583.55,2026-12-21,Newegg,TFH_CPU,Sold by Newegg
+CPU,CPU005,Ryzen 7 7800X3D,New,339.98,2026-12-21,Newegg,TFH_CPU,Sold by Newegg
+CPU,CPU009,Core Ultra 7 270K Plus,New,309.99,2026-12-21,Newegg,TFH_CPU,Sold by Newegg
+CPU,CPU023,Core Ultra 7 265K,New,306.25,2026-12-21,Newegg,TFH_CPU,Sold by Newegg
+CPU,CPU018,Ryzen 5 9600X,New,209.0,2026-12-21,Newegg,TFH_CPU,Sold by Newegg
+CPU,CPU025,Ryzen 5 7600X,New,169.0,2026-12-21,Newegg,TFH_CPU,Sold by Newegg
+CPU,CPU028,Core Ultra 5 225,New,159.99,2026-12-21,Newegg,TFH_CPU,Sold by Newegg
+CPU,CPU001,Ryzen 7 9850X3D,New,419.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU002,Ryzen 7 9800X3D,New,400.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU003,Ryzen 9 9950X3D,New,599.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU004,Ryzen 9 9900X3D,New,526.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU005,Ryzen 7 7800X3D,New,339.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU006,Ryzen 9 7950X3D,New,650.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU007,Ryzen 5 7600X3D,New,250.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU008,Core i9-14900K,New,449.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU009,Core Ultra 7 270K Plus,New,330.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU011,Ryzen 9 9950X,New,490.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU013,Core i7-14700K,New,369.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU015,Ryzen 9 9900X,New,331.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU016,Core Ultra 5 250K Plus,New,220.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU017,Core i5-14600K,New,250.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU018,Ryzen 5 9600X,New,177.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU019,Core Ultra 9 285K,New,484.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU021,Core i5-13600K,New,339.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU022,Ryzen 7 7700X,New,239.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU023,Core Ultra 7 265K,New,340.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU024,Ryzen 9 7900X,New,285.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU025,Ryzen 5 7600X,New,159.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU026,Core Ultra 5 245K,New,179.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU027,Core i7-12700K,New,283.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU028,Core Ultra 5 225,New,180.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU029,Core i5-12600K,New,247.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+CPU,CPU030,Core i5-14400,New,180.0,2026-11-20,Lowest found,TOMS_CPU,Date is when the article was last updated
+GPU,GPU001,GeForce RTX 5090,New,7287.0,2026-12-23,Amazon,PMP,Lowest listing
+GPU,GPU003,GeForce RTX 5080,New,2099.99,2026-12-22,Amazon,PMP,Lowest listing
+GPU,GPU007,GeForce RTX 5070 Ti,New,1499.99,2026-12-23,Amazon,PMP,Lowest listing
+GPU,GPU014,GeForce RTX 5070,New,919.99,2026-12-23,Amazon,PMP,Lowest listing
+GPU,GPU025,GeForce RTX 5060 Ti 16GB,New,839.99,2026-12-23,Amazon,PMP,Lowest listing
+GPU,GPU027,GeForce RTX 5060 Ti 8GB,New,569.99,2026-12-23,Amazon,PMP,Lowest listing
+GPU,GPU032,GeForce RTX 5060,New,539.99,2026-12-23,Amazon,PMP,Lowest listing
+GPU,GPU008,Radeon RX 9070 XT,New,1045.0,2026-12-23,Amazon,PMP,Lowest listing
+GPU,GPU010,Radeon RX 9070,New,949.9,2026-12-23,Amazon,PMP,Lowest listing
+GPU,GPU028,Radeon RX 9060 XT 16GB,New,755.0,2026-12-23,Amazon,PMP,Lowest listing
+GPU,GPU028,Radeon RX 9060 XT 16GB,New,759.99,2026-12-20,Newegg,TFH_GPU,Lowest listing
+GPU,GPU025,GeForce RTX 5060 Ti 16GB,New,829.99,2026-12-20,Newegg,TFH_GPU,Lowest listing
+GPU,GPU014,GeForce RTX 5070,New,919.99,2026-12-20,Newegg,TFH_GPU,Lowest listing
+GPU,GPU010,Radeon RX 9070,New,949.99,2026-12-20,Newegg,TFH_GPU,Lowest listing
+GPU,GPU008,Radeon RX 9070 XT,New,1019.99,2026-12-20,Newegg,TFH_GPU,Lowest listing
+GPU,GPU007,GeForce RTX 5070 Ti,New,1399.99,2026-12-20,Newegg,TFH_GPU,Lowest listing
+GPU,GPU003,GeForce RTX 5080,New,1999.99,2026-12-20,Newegg,TFH_GPU,Lowest listing
+GPU,GPU001,GeForce RTX 5090,New,6999.99,2026-12-20,Newegg,TFH_GPU,Lowest listing
+GPU,GPU019,Radeon RX 9070 GRE,New,729.99,2026-12-23,Newegg,NEWEGG_GRE,Sold by Newegg

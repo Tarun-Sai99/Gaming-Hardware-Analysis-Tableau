@@ -1,0 +1,108 @@
+cpu_id,cpu_name,vendor,product_series,is_current_gen,test_type,relative_score_pct,baseline_cpu,source_id
+CPU001,Ryzen 7 9850X3D,AMD,Ryzen 9000,Yes,Gaming 1080p,100.0,Ryzen 7 9850X3D,TOMS_CPU
+CPU001,Ryzen 7 9850X3D,AMD,Ryzen 9000,Yes,Single-threaded,93.2,Core Ultra 7 270K Plus,TOMS_CPU
+CPU001,Ryzen 7 9850X3D,AMD,Ryzen 9000,Yes,Multi-threaded,54.8,Ryzen 9 9950X3D2,TOMS_CPU
+CPU002,Ryzen 7 9800X3D,AMD,Ryzen 9000,Yes,Gaming 1080p,97.0,Ryzen 7 9850X3D,TOMS_CPU
+CPU002,Ryzen 7 9800X3D,AMD,Ryzen 9000,Yes,Single-threaded,87.6,Core Ultra 7 270K Plus,TOMS_CPU
+CPU002,Ryzen 7 9800X3D,AMD,Ryzen 9000,Yes,Multi-threaded,54.7,Ryzen 9 9950X3D2,TOMS_CPU
+CPU003,Ryzen 9 9950X3D,AMD,Ryzen 9000,Yes,Gaming 1080p,95.7,Ryzen 7 9850X3D,TOMS_CPU
+CPU003,Ryzen 9 9950X3D,AMD,Ryzen 9000,Yes,Single-threaded,92.8,Core Ultra 7 270K Plus,TOMS_CPU
+CPU003,Ryzen 9 9950X3D,AMD,Ryzen 9000,Yes,Multi-threaded,96.2,Ryzen 9 9950X3D2,TOMS_CPU
+CPU004,Ryzen 9 9900X3D,AMD,Ryzen 9000,Yes,Gaming 1080p,86.9,Ryzen 7 9850X3D,TOMS_CPU
+CPU004,Ryzen 9 9900X3D,AMD,Ryzen 9000,Yes,Single-threaded,90.8,Core Ultra 7 270K Plus,TOMS_CPU
+CPU004,Ryzen 9 9900X3D,AMD,Ryzen 9000,Yes,Multi-threaded,74.1,Ryzen 9 9950X3D2,TOMS_CPU
+CPU005,Ryzen 7 7800X3D,AMD,Ryzen 7000,No,Gaming 1080p,85.6,Ryzen 7 9850X3D,TOMS_CPU
+CPU005,Ryzen 7 7800X3D,AMD,Ryzen 7000,No,Single-threaded,77.3,Core Ultra 7 270K Plus,TOMS_CPU
+CPU005,Ryzen 7 7800X3D,AMD,Ryzen 7000,No,Multi-threaded,42.8,Ryzen 9 9950X3D2,TOMS_CPU
+CPU006,Ryzen 9 7950X3D,AMD,Ryzen 7000,No,Gaming 1080p,83.9,Ryzen 7 9850X3D,TOMS_CPU
+CPU006,Ryzen 9 7950X3D,AMD,Ryzen 7000,No,Single-threaded,85.4,Core Ultra 7 270K Plus,TOMS_CPU
+CPU006,Ryzen 9 7950X3D,AMD,Ryzen 7000,No,Multi-threaded,81.8,Ryzen 9 9950X3D2,TOMS_CPU
+CPU007,Ryzen 5 7600X3D,AMD,Ryzen 7000,No,Gaming 1080p,80.6,Ryzen 7 9850X3D,TOMS_CPU
+CPU007,Ryzen 5 7600X3D,AMD,Ryzen 7000,No,Single-threaded,73.2,Core Ultra 7 270K Plus,TOMS_CPU
+CPU007,Ryzen 5 7600X3D,AMD,Ryzen 7000,No,Multi-threaded,31.8,Ryzen 9 9950X3D2,TOMS_CPU
+CPU008,Core i9-14900K,Intel,Core 14th Gen,No,Gaming 1080p,78.2,Ryzen 7 9850X3D,TOMS_CPU
+CPU008,Core i9-14900K,Intel,Core 14th Gen,No,Single-threaded,95.4,Core Ultra 7 270K Plus,TOMS_CPU
+CPU008,Core i9-14900K,Intel,Core 14th Gen,No,Multi-threaded,80.7,Ryzen 9 9950X3D2,TOMS_CPU
+CPU009,Core Ultra 7 270K Plus,Intel,Core Ultra 200,Yes,Gaming 1080p,77.5,Ryzen 7 9850X3D,TOMS_CPU
+CPU009,Core Ultra 7 270K Plus,Intel,Core Ultra 200,Yes,Single-threaded,100.0,Core Ultra 7 270K Plus,TOMS_CPU
+CPU009,Core Ultra 7 270K Plus,Intel,Core Ultra 200,Yes,Multi-threaded,91.9,Ryzen 9 9950X3D2,TOMS_CPU
+CPU010,Ryzen 9 7900X3D,AMD,Ryzen 7000,No,Gaming 1080p,77.1,Ryzen 7 9850X3D,TOMS_CPU
+CPU010,Ryzen 9 7900X3D,AMD,Ryzen 7000,No,Single-threaded,83.0,Core Ultra 7 270K Plus,TOMS_CPU
+CPU010,Ryzen 9 7900X3D,AMD,Ryzen 7000,No,Multi-threaded,58.9,Ryzen 9 9950X3D2,TOMS_CPU
+CPU011,Ryzen 9 9950X,AMD,Ryzen 9000,Yes,Gaming 1080p,76.9,Ryzen 7 9850X3D,TOMS_CPU
+CPU011,Ryzen 9 9950X,AMD,Ryzen 9000,Yes,Single-threaded,93.3,Core Ultra 7 270K Plus,TOMS_CPU
+CPU011,Ryzen 9 9950X,AMD,Ryzen 9000,Yes,Multi-threaded,93.0,Ryzen 9 9950X3D2,TOMS_CPU
+CPU012,Core i9-13900K,Intel,Core 13th Gen,No,Gaming 1080p,76.8,Ryzen 7 9850X3D,TOMS_CPU
+CPU012,Core i9-13900K,Intel,Core 13th Gen,No,Single-threaded,92.4,Core Ultra 7 270K Plus,TOMS_CPU
+CPU012,Core i9-13900K,Intel,Core 13th Gen,No,Multi-threaded,77.9,Ryzen 9 9950X3D2,TOMS_CPU
+CPU013,Core i7-14700K,Intel,Core 14th Gen,No,Gaming 1080p,76.4,Ryzen 7 9850X3D,TOMS_CPU
+CPU013,Core i7-14700K,Intel,Core 14th Gen,No,Single-threaded,90.1,Core Ultra 7 270K Plus,TOMS_CPU
+CPU013,Core i7-14700K,Intel,Core 14th Gen,No,Multi-threaded,72.2,Ryzen 9 9950X3D2,TOMS_CPU
+CPU014,Core i7-13700K,Intel,Core 13th Gen,No,Gaming 1080p,75.8,Ryzen 7 9850X3D,TOMS_CPU
+CPU014,Core i7-13700K,Intel,Core 13th Gen,No,Single-threaded,86.7,Core Ultra 7 270K Plus,TOMS_CPU
+CPU014,Core i7-13700K,Intel,Core 13th Gen,No,Multi-threaded,64.5,Ryzen 9 9950X3D2,TOMS_CPU
+CPU015,Ryzen 9 9900X,AMD,Ryzen 9000,Yes,Gaming 1080p,73.9,Ryzen 7 9850X3D,TOMS_CPU
+CPU015,Ryzen 9 9900X,AMD,Ryzen 9000,Yes,Single-threaded,92.2,Core Ultra 7 270K Plus,TOMS_CPU
+CPU015,Ryzen 9 9900X,AMD,Ryzen 9000,Yes,Multi-threaded,73.7,Ryzen 9 9950X3D2,TOMS_CPU
+CPU016,Core Ultra 5 250K Plus,Intel,Core Ultra 200,Yes,Gaming 1080p,73.3,Ryzen 7 9850X3D,TOMS_CPU
+CPU016,Core Ultra 5 250K Plus,Intel,Core Ultra 200,Yes,Single-threaded,94.0,Core Ultra 7 270K Plus,TOMS_CPU
+CPU016,Core Ultra 5 250K Plus,Intel,Core Ultra 200,Yes,Multi-threaded,68.2,Ryzen 9 9950X3D2,TOMS_CPU
+CPU017,Core i5-14600K,Intel,Core 14th Gen,No,Gaming 1080p,72.8,Ryzen 7 9850X3D,TOMS_CPU
+CPU017,Core i5-14600K,Intel,Core 14th Gen,No,Single-threaded,85.8,Core Ultra 7 270K Plus,TOMS_CPU
+CPU017,Core i5-14600K,Intel,Core 14th Gen,No,Multi-threaded,51.9,Ryzen 9 9950X3D2,TOMS_CPU
+CPU018,Ryzen 5 9600X,AMD,Ryzen 9000,Yes,Gaming 1080p,72.6,Ryzen 7 9850X3D,TOMS_CPU
+CPU018,Ryzen 5 9600X,AMD,Ryzen 9000,Yes,Single-threaded,89.0,Core Ultra 7 270K Plus,TOMS_CPU
+CPU018,Ryzen 5 9600X,AMD,Ryzen 9000,Yes,Multi-threaded,38.2,Ryzen 9 9950X3D2,TOMS_CPU
+CPU019,Core Ultra 9 285K,Intel,Core Ultra 200,Yes,Gaming 1080p,71.8,Ryzen 7 9850X3D,TOMS_CPU
+CPU019,Core Ultra 9 285K,Intel,Core Ultra 200,Yes,Single-threaded,98.5,Core Ultra 7 270K Plus,TOMS_CPU
+CPU019,Core Ultra 9 285K,Intel,Core Ultra 200,Yes,Multi-threaded,85.3,Ryzen 9 9950X3D2,TOMS_CPU
+CPU020,Ryzen 9 7950X,AMD,Ryzen 7000,No,Gaming 1080p,71.0,Ryzen 7 9850X3D,TOMS_CPU
+CPU020,Ryzen 9 7950X,AMD,Ryzen 7000,No,Single-threaded,85.2,Core Ultra 7 270K Plus,TOMS_CPU
+CPU020,Ryzen 9 7950X,AMD,Ryzen 7000,No,Multi-threaded,84.6,Ryzen 9 9950X3D2,TOMS_CPU
+CPU021,Core i5-13600K,Intel,Core 13th Gen,No,Gaming 1080p,70.9,Ryzen 7 9850X3D,TOMS_CPU
+CPU021,Core i5-13600K,Intel,Core 13th Gen,No,Single-threaded,82.4,Core Ultra 7 270K Plus,TOMS_CPU
+CPU021,Core i5-13600K,Intel,Core 13th Gen,No,Multi-threaded,48.3,Ryzen 9 9950X3D2,TOMS_CPU
+CPU022,Ryzen 7 7700X,AMD,Ryzen 7000,No,Gaming 1080p,70.6,Ryzen 7 9850X3D,TOMS_CPU
+CPU022,Ryzen 7 7700X,AMD,Ryzen 7000,No,Single-threaded,84.0,Core Ultra 7 270K Plus,TOMS_CPU
+CPU022,Ryzen 7 7700X,AMD,Ryzen 7000,No,Multi-threaded,45.0,Ryzen 9 9950X3D2,TOMS_CPU
+CPU023,Core Ultra 7 265K,Intel,Core Ultra 200,Yes,Gaming 1080p,70.3,Ryzen 7 9850X3D,TOMS_CPU
+CPU023,Core Ultra 7 265K,Intel,Core Ultra 200,Yes,Single-threaded,96.8,Core Ultra 7 270K Plus,TOMS_CPU
+CPU023,Core Ultra 7 265K,Intel,Core Ultra 200,Yes,Multi-threaded,75.9,Ryzen 9 9950X3D2,TOMS_CPU
+CPU024,Ryzen 9 7900X,AMD,Ryzen 7000,No,Gaming 1080p,69.2,Ryzen 7 9850X3D,TOMS_CPU
+CPU025,Ryzen 5 7600X,AMD,Ryzen 7000,No,Gaming 1080p,67.3,Ryzen 7 9850X3D,TOMS_CPU
+CPU025,Ryzen 5 7600X,AMD,Ryzen 7000,No,Single-threaded,71.5,Core Ultra 7 270K Plus,TOMS_CPU
+CPU025,Ryzen 5 7600X,AMD,Ryzen 7000,No,Multi-threaded,30.1,Ryzen 9 9950X3D2,TOMS_CPU
+CPU026,Core Ultra 5 245K,Intel,Core Ultra 200,Yes,Gaming 1080p,67.1,Ryzen 7 9850X3D,TOMS_CPU
+CPU026,Core Ultra 5 245K,Intel,Core Ultra 200,Yes,Single-threaded,92.5,Core Ultra 7 270K Plus,TOMS_CPU
+CPU026,Core Ultra 5 245K,Intel,Core Ultra 200,Yes,Multi-threaded,53.6,Ryzen 9 9950X3D2,TOMS_CPU
+CPU027,Core i7-12700K,Intel,Core 12th Gen,No,Gaming 1080p,65.8,Ryzen 7 9850X3D,TOMS_CPU
+CPU027,Core i7-12700K,Intel,Core 12th Gen,No,Single-threaded,79.7,Core Ultra 7 270K Plus,TOMS_CPU
+CPU027,Core i7-12700K,Intel,Core 12th Gen,No,Multi-threaded,49.9,Ryzen 9 9950X3D2,TOMS_CPU
+CPU028,Core Ultra 5 225,Intel,Core Ultra 200,Yes,Gaming 1080p,62.5,Ryzen 7 9850X3D,TOMS_CPU
+CPU028,Core Ultra 5 225,Intel,Core Ultra 200,Yes,Single-threaded,87.3,Core Ultra 7 270K Plus,TOMS_CPU
+CPU028,Core Ultra 5 225,Intel,Core Ultra 200,Yes,Multi-threaded,36.7,Ryzen 9 9950X3D2,TOMS_CPU
+CPU029,Core i5-12600K,Intel,Core 12th Gen,No,Gaming 1080p,60.8,Ryzen 7 9850X3D,TOMS_CPU
+CPU029,Core i5-12600K,Intel,Core 12th Gen,No,Single-threaded,78.6,Core Ultra 7 270K Plus,TOMS_CPU
+CPU029,Core i5-12600K,Intel,Core 12th Gen,No,Multi-threaded,38.0,Ryzen 9 9950X3D2,TOMS_CPU
+CPU030,Core i5-14400,Intel,Core 14th Gen,No,Gaming 1080p,58.0,Ryzen 7 9850X3D,TOMS_CPU
+CPU030,Core i5-14400,Intel,Core 14th Gen,No,Single-threaded,75.4,Core Ultra 7 270K Plus,TOMS_CPU
+CPU030,Core i5-14400,Intel,Core 14th Gen,No,Multi-threaded,31.4,Ryzen 9 9950X3D2,TOMS_CPU
+CPU031,Ryzen 9 9950X3D2,AMD,Ryzen 9000,Yes,Single-threaded,92.2,Core Ultra 7 270K Plus,TOMS_CPU
+CPU031,Ryzen 9 9950X3D2,AMD,Ryzen 9000,Yes,Multi-threaded,100.0,Ryzen 9 9950X3D2,TOMS_CPU
+CPU032,Ryzen 7 9700X,AMD,Ryzen 9000,Yes,Single-threaded,90.6,Core Ultra 7 270K Plus,TOMS_CPU
+CPU032,Ryzen 7 9700X,AMD,Ryzen 9000,Yes,Multi-threaded,45.4,Ryzen 9 9950X3D2,TOMS_CPU
+CPU033,Ryzen 7 7700X3D,AMD,Ryzen 7000,No,Single-threaded,70.2,Core Ultra 7 270K Plus,TOMS_CPU
+CPU033,Ryzen 7 7700X3D,AMD,Ryzen 7000,No,Multi-threaded,40.0,Ryzen 9 9950X3D2,TOMS_CPU
+CPU034,Ryzen 7 5800X3D,AMD,Ryzen 5000,No,Single-threaded,65.9,Core Ultra 7 270K Plus,TOMS_CPU
+CPU034,Ryzen 7 5800X3D,AMD,Ryzen 5000,No,Multi-threaded,33.3,Ryzen 9 9950X3D2,TOMS_CPU
+CPU035,Core i5-13400F,Intel,Core 13th Gen,No,Single-threaded,74.0,Core Ultra 7 270K Plus,TOMS_CPU
+CPU035,Core i5-13400F,Intel,Core 13th Gen,No,Multi-threaded,32.0,Ryzen 9 9950X3D2,TOMS_CPU
+CPU036,Ryzen 7 5700X,AMD,Ryzen 5000,No,Single-threaded,67.0,Core Ultra 7 270K Plus,TOMS_CPU
+CPU036,Ryzen 7 5700X,AMD,Ryzen 5000,No,Multi-threaded,29.5,Ryzen 9 9950X3D2,TOMS_CPU
+CPU037,Core i5-12400F,Intel,Core 12th Gen,No,Single-threaded,69.5,Core Ultra 7 270K Plus,TOMS_CPU
+CPU037,Core i5-12400F,Intel,Core 12th Gen,No,Multi-threaded,24.0,Ryzen 9 9950X3D2,TOMS_CPU
+CPU038,Ryzen 5 5500,AMD,Ryzen 5000,No,Single-threaded,60.0,Core Ultra 7 270K Plus,TOMS_CPU
+CPU038,Ryzen 5 5500,AMD,Ryzen 5000,No,Multi-threaded,21.9,Ryzen 9 9950X3D2,TOMS_CPU
+CPU039,Core i3-14100F,Intel,Core 14th Gen,No,Multi-threaded,19.2,Ryzen 9 9950X3D2,TOMS_CPU
+CPU040,Core i3-13100F,Intel,Core 13th Gen,No,Single-threaded,71.0,Core Ultra 7 270K Plus,TOMS_CPU
+CPU041,Core i3-12100F,Intel,Core 12th Gen,No,Single-threaded,67.3,Core Ultra 7 270K Plus,TOMS_CPU

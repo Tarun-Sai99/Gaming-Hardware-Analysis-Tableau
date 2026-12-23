@@ -1,0 +1,18 @@
+source_id,source_name,url,source_updated,used_for,accessed
+TOMS_GPU,Tom's Hardware GPU benchmarks hierarchy,"https://www.tomshardware.com/reviews/gpu-hierarchy,4388.html",2026-11-18,"GPU frame rates. Native resolution, high/ultra settings, no upscaling, Ryzen 7 9800X3D test PC. Raster is the geometric mean of 11 games.",2026-12-23
+TOMS_CPU,Tom's Hardware CPU benchmarks hierarchy,"https://www.tomshardware.com/reviews/cpu-hierarchy,4312.html",2026-11-20,"CPU scores, cores, clocks, power, and fallback street prices. Gaming is 17 games at 1080p with an RTX 5090.",2026-12-23
+WIKI_NV,Wikipedia: List of Nvidia graphics processing units,https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units,,"GeForce specs, launch dates and MSRP. Shader counts are derived from the FP32 and boost clock figures.",2026-12-23
+WIKI_AMD,Wikipedia: List of AMD graphics processing units,https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units,,"Radeon specs, launch dates and MSRP.",2026-12-23
+TOMS_GRE,Tom's Hardware: RX 9070 GRE goes global,https://www.tomshardware.com/pc-components/gpus/amds-formerly-china-exclusive-radeon-rx-9070-gre-goes-global-for-usd549-on-june-2-rdna-4-gpu-will-bridge-the-gap-between-rx-9060-xt-and-rx-9070,2026-06-01,RX 9070 GRE US launch date and price only.,2026-12-23
+WIKI_ARC,Wikipedia: Intel Arc,https://en.wikipedia.org/wiki/Intel_Arc,,"Arc specs, launch dates and MSRP.",2026-12-23
+WIKI_RYZEN,Wikipedia: List of AMD Ryzen processors,https://en.wikipedia.org/wiki/List_of_AMD_Ryzen_processors,,"Ryzen launch dates, MSRP and cache.",2026-12-23
+WIKI_RPL,Wikipedia: Raptor Lake,https://en.wikipedia.org/wiki/Raptor_Lake,,"Core 13th and 14th Gen launch dates, MSRP and cache.",2026-12-23
+WIKI_ADL,Wikipedia: Alder Lake,https://en.wikipedia.org/wiki/Alder_Lake,,"Core 12th Gen MSRP, cache and K-series launch date.",2026-12-23
+TOMS_ADL,Tom's Hardware: Intel unveils 22 Alder Lake-S desktop chips,https://www.tomshardware.com/news/intel-unveils-22-more-affordable-alder-lake-s-desktop-chips-new-laminar-coolers,2022-01-04,Launch date of the i5-12400F and i3-12100F only.,2026-12-23
+WIKI_ARL,Wikipedia: Arrow Lake,https://en.wikipedia.org/wiki/Arrow_Lake_(microprocessor),,"Core Ultra 200 launch dates, MSRP and cache.",2026-12-23
+BVG,Best Value GPU price history (US),https://bestvaluegpu.com/,2026-12-22,"Monthly GPU prices: median of the lowest daily price, Newegg for new and eBay for used. Data marked CC0 on the site.",2026-12-23
+PMP,PlanMyPC GPU Price Index,https://planmypc.com/gpu-prices,2026-12-23,"Cheapest Amazon GPU listing. Asks for credit: ""PlanMyPC GPU Price Index"", December 23, 2026.",2026-12-23
+TFH_GPU,TechFuel HQ GPU hierarchy,https://techfuelhq.com/articles/gpu-hierarchy-2026/,2026-12-20,Newegg GPU prices only.,2026-12-23
+TFH_CPU,TechFuel HQ CPU hierarchy,https://techfuelhq.com/articles/cpu-hierarchy-2026/,2026-12-21,"Newegg CPU prices, and L3 cache for X3D chips.",2026-12-23
+DCD,Datacenter Disk CPU price tracker,https://datacenterdisk.com/cpu-price-tracker,2026-12-23,Cheapest new Amazon CPU listing.,2026-12-23
+NEWEGG_GRE,"Newegg listing, Gigabyte RX 9070 GRE",https://www.newegg.com/gigabyte-gaming-oc-radeon-rx-9070-gre-12gb-graphics-card/p/N82E16814932827,2026-12-23,RX 9070 GRE price only.,2026-12-23
