@@ -17,9 +17,9 @@ One interactive dashboard with four charts, three headline figures and filters f
 
 ## 📊 Dashboard
 
-![Dashboard preview](images/dashboard_preview.png)
+![GPU Value Dashboard](images/dashboard.png)
 
-*Preview drawn in Python from the same data. Open [`Gaming_Hardware_Analysis.twbx`](Gaming_Hardware_Analysis.twbx) in Tableau for the interactive version.*
+Open [`Gaming_Hardware_Analysis.twbx`](Gaming_Hardware_Analysis.twbx) in Tableau for the interactive version.
 
 | Chart | What it answers |
 |---|---|
@@ -115,7 +115,7 @@ python scripts/check_data.py
 ```
 ├── Gaming_Hardware_Analysis.twbx   # Tableau workbook with its data
 ├── data/                           # CSV files, sources and data dictionary
-├── images/                         # Dashboard preview
+├── images/                         # Dashboard screenshot
 ├── scripts/
 │   └── check_data.py               # Data checks and headline figures
 └── README.md
